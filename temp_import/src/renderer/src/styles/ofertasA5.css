@@ -1,0 +1,217 @@
+/* src/styles/ofertasA5.css */
+
+/* —————————————— */
+/*  Fuentes y @font-face */
+/* —————————————— */
+@import url('https://fonts.googleapis.com/css2?family=Hedvig+Letters+Serif:opsz@12..24&family=Lexend:wght@100..900&family=Permanent+Marker&family=Racing+Sans+One&family=Special+Elite&display=swap');
+
+@font-face {
+  font-family: "Made Tommy";
+  src: url("../media/MADE_TOMMY_Regular_PERSONAL_USE.otf") format("opentype");
+}
+
+@font-face {
+  font-family: "protest riot";
+  src: url("../media/ProtestRiot-Regular.ttf") format("opentype");
+}
+
+@font-face {
+  font-family: "Aptos black";
+  src: url("../media/aptos-balck.ttf") format("opentype");
+}
+
+/* —————————————— */
+/*  PREVIEW WRAPPER  */
+/* —————————————— */
+.OfertaA5-previewWrapper {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+
+/* —————————————— */
+/*     PÁGINA A5     */
+/* —————————————— */
+/* Ancho = 210 mm (igual al alto de A4), alto = 148 mm */
+.OfertaA5-page {
+  position: relative;
+  width: 210mm;
+  height: 210mm;
+  box-sizing: border-box;
+  border: 1px solid #ccc;
+}
+
+/* —————————————— */
+/*     IMAGEN FONDO   */
+/* —————————————— */
+.OfertaA5-bg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: 0;
+}
+
+/* —————————————— */
+/*  TEXTOS ARRASTRABLES */
+/* —————————————— */
+.OfertaA5-handle-brand,
+.OfertaA5-handle-desc,
+.OfertaA5-handle-price {
+  position: absolute;
+  z-index: 1;
+  cursor: move;
+  text-align: center;
+  white-space: pre-wrap;
+}
+
+/* tipografías según tipo */
+.OfertaA5-text-brand {
+  font-family: "Made Tommy", cursive !important;
+  color: #000000 !important;
+}
+
+.OfertaA5-text-description {
+  font-family: "Lexend", sans-serif !important;
+  color: #000000 !important;
+}
+
+.OfertaA5-text-price {
+  font-family: "protest riot", cursive !important;
+  color: #000000 !important;
+}
+
+.OfertaA5-text-price-legend {
+  font-family: "lexend" !important;
+  color: #000000 !important;
+}
+
+/* Leyenda de promo condicional */
+.oferta__promo-legend {
+  margin-top: 6px;
+  font-size: clamp(11px, 2vw, 16px);
+  line-height: 1.2;
+  font-weight: 700;
+  padding: 6px 10px;
+  border: 2px dashed #000;
+  /* estilo “promo” */
+  border-radius: 10px;
+  display: inline-block;
+  letter-spacing: 0.3px;
+  background: rgba(255, 255, 255, 0.8);
+  /* para que no se pierda sobre la plantilla */
+}
+
+/* —————————————— */
+/*    LÍNEA DE CENTRADO  */
+/* —————————————— */
+/* Si prefieres usar CSS en lugar de inline-style para la guía: */
+.OfertaA5-guide {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 50%;
+  border-left: 1px dashed red;
+  pointer-events: none;
+  z-index: 5;
+}
+
+/* —————————————— */
+/*     CONTROLES A5    */
+/* —————————————— */
+.OfertaA5-controls {
+  width: 300px;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  font-family: "Lexend", sans-serif !important;
+}
+
+/* cajas de cada sección */
+.OfertaA5-editBox {
+  border: 2px solid #e42413;
+  border-radius: 5px;
+  padding: 8px;
+}
+
+.OfertaA5-editBox label {
+  display: block;
+  margin-bottom: 4px;
+  font-size: 0.9rem;
+}
+
+.OfertaA5-editBox input,
+.OfertaA5-editBox textarea {
+  width: 100%;
+  padding: 4px;
+  border: 1px solid #ccc;
+  border-radius: 2px;
+  font-family: inherit;
+  margin-bottom: 8px;
+  box-sizing: border-box;
+}
+
+/* botón de imprimir */
+.OfertaA5-printBtn {
+  margin-top: auto;
+  padding: 10px 20px;
+  background-color: #e42413;
+  color: white;
+  border: 2px solid #e42413;
+  border-radius: 5px;
+  cursor: pointer;
+  font-family: "Lexend", sans-serif;
+  font-weight: bolder;
+  transition: background-color 0.2s ease-in-out, color 0.2s ease-in-out;
+}
+
+.OfertaA5-printBtn:hover {
+  background-color: white;
+  color: #e42413;
+}
+
+/* boton volver */
+.OfertaA5-backButton {
+  position: absolute;
+  top: 16px;
+  left: 16px;
+  z-index: 10;
+}
+
+/* —————————————— */
+/*        PRINT       */
+/* —————————————— */
+@media print {
+
+  /* ocultar controles y botón volver */
+  .OfertaA5-controls,
+  .OfertaA5-backButton {
+    display: none !important;
+  }
+
+  /* alinea preview arriba */
+  .OfertaA5-previewWrapper {
+    align-items: flex-start !important;
+  }
+
+  /* quita bordes y escalado para que ocupe bien la hoja A4 */
+  @page {
+    size: A4 portrait;
+    margin: 0;
+  }
+
+  .OfertaA5-page {
+    border: none;
+    transform: scale(1.16);
+    transform-origin: top center;
+  }
+
+  .OfertaA5-bg {
+    display: none !important;
+  }
+}

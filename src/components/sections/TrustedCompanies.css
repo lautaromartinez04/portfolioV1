@@ -1,0 +1,166 @@
+.companies-section {
+    padding: 5rem 2rem;
+    background: linear-gradient(180deg, #1e293b 0%, #2563eb 100%);
+    /* Transition from Slate 800 (Projects) to Bright Blue */
+    position: relative;
+    z-index: 2;
+    overflow: hidden;
+}
+
+.companies-title {
+    color: white;
+    text-align: center;
+    margin-bottom: 4rem;
+    font-size: 3rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+/* Reusing animation classes */
+.animated-title {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 0.2rem;
+}
+
+.title-char {
+    color: rgba(255, 255, 255, 0.3);
+    position: relative;
+    font-weight: 800;
+}
+
+.companies-container {
+    display: flex;
+    justify-content: center;
+    gap: 4rem;
+    flex-wrap: wrap;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Rotating Border Card Effect */
+.company-card {
+    position: relative;
+    width: 300px;
+    height: 350px;
+    background: #1e293b;
+    /* Fallback */
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    text-decoration: none;
+    cursor: pointer;
+    overflow: hidden;
+    /* Essential for masking the spinner */
+    /* Remove old styles */
+    border: none;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.5);
+    transition: transform 0.3s ease;
+}
+
+.company-card:hover {
+    transform: translateY(-5px);
+}
+
+/* The spinning gradient layer */
+.company-card::before {
+    content: '';
+    position: absolute;
+    width: 150%;
+    height: 150%;
+    background: conic-gradient(transparent, transparent, transparent, #ffffff);
+    /* White tail */
+    animation: rotateBorder 4s linear infinite;
+    top: -25%;
+    left: -25%;
+}
+
+/* The inner card content layer (covers the middle of the spinner) */
+.company-card::after {
+    content: '';
+    position: absolute;
+    inset: 3px;
+    /* Thickness of the border */
+    background: #0f172a;
+    /* Dark inner background ("mas oscurito") */
+    border-radius: 18px;
+    /* Slightly less than parent */
+    z-index: 1;
+}
+
+/* Animation Keyframes */
+@keyframes rotateBorder {
+    0% {
+        transform: rotate(0deg);
+    }
+
+    100% {
+        transform: rotate(360deg);
+    }
+}
+
+/* Ensure content is above the inner background layer */
+.company-logo-wrapper,
+.company-name {
+    position: relative;
+    z-index: 2;
+}
+
+.company-logo-wrapper {
+    width: 120px;
+    height: 120px;
+    margin-bottom: 2rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 50%;
+    padding: 1rem;
+    transition: all 0.3s ease;
+}
+
+.company-card:hover .company-logo-wrapper {
+    background: rgba(255, 255, 255, 0.1);
+    transform: scale(1.1);
+}
+
+.company-logo {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    filter: drop-shadow(0 0 5px rgba(0, 0, 0, 0.5));
+}
+
+.company-name {
+    color: #e2e8f0;
+    /* Slate 200 */
+    font-size: 1.25rem;
+    font-weight: 600;
+    margin: 0;
+    transition: color 0.3s ease;
+}
+
+.company-card:hover .company-name {
+    color: #38bdf8;
+    /* Sky 400 */
+}
+
+@media (max-width: 768px) {
+    .companies-section {
+        padding: 3rem 1rem;
+    }
+
+    .companies-container {
+        gap: 2rem;
+    }
+
+    .company-card {
+        width: 100%;
+        max-width: 350px;
+    }
+}

@@ -1,0 +1,37 @@
+.unidades-page .card-unit{
+  border-radius: var(--radius);
+  border:1px solid var(--nox-border);
+  background:#fff;
+  box-shadow: var(--shadow);
+}
+.unit-header{
+  padding: 12px 14px;
+  border-bottom:1px solid var(--nox-border);
+  display:flex; align-items:center; justify-content:space-between;
+}
+.unit-title{
+  font-weight:800; letter-spacing:.2px; margin:0;
+}
+.unit-actions .btn{ border-radius:10px; }
+
+.unit-body{ padding: 12px; }
+.unit-puestos{ display:flex; flex-direction:column; gap:8px; }
+
+/* item de puesto */
+.puesto-item{
+  display:flex; align-items:center; justify-content:space-between;
+  padding:10px 12px; border:1px solid var(--nox-border);
+  border-radius:10px; background: #fff;
+}
+.puesto-left{ display:flex; align-items:center; gap:10px; }
+.puesto-name{ font-weight:600; }
+.puesto-desc{ color:#64748b; font-size:.95rem; }
+
+.puesto-actions .btn{ border-radius:8px; }
+
+/* pie con + */
+.unit-footer{
+  border-top:1px dashed var(--nox-border);
+  margin-top:10px; padding-top:10px;
+  display:flex; justify-content:flex-end;
+}

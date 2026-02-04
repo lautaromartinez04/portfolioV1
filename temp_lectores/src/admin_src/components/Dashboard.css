@@ -1,0 +1,641 @@
+/* Google Fonts Import */
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap');
+
+:root {
+    --font-main: 'Outfit', sans-serif;
+    --bg-gradient: linear-gradient(135deg, #4f46e5 0%, #7c3aed 100%);
+    --card-bg: rgba(255, 255, 255, 0.1);
+    --card-border: rgba(255, 255, 255, 0.2);
+    --text-white: #ffffff;
+    --text-dim: rgba(255, 255, 255, 0.7);
+    --primary-gradient: linear-gradient(90deg, #06b6d4 0%, #3b82f6 100%);
+    --success-color: #10b981;
+    --danger-color: #ef4444;
+}
+
+body {
+    margin: 0;
+    font-family: var(--font-main);
+    background: var(--bg-gradient);
+    color: var(--text-white);
+    min-height: 100vh;
+    -webkit-font-smoothing: antialiased;
+}
+
+.dashboard-container {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 2rem;
+    min-height: 100vh;
+}
+
+/* Header */
+/* Header */
+.dashboard-header {
+    display: flex;
+    flex-direction: column;
+    /* Stack vertically for global centering */
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 3rem;
+    gap: 1.5rem;
+    text-align: center;
+}
+
+.dashboard-title {
+    font-size: 3.5rem;
+    /* Make it bigger */
+    font-weight: 700;
+    margin: 0;
+    background: linear-gradient(to right, #fff, #bfdbfe);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    letter-spacing: -2px;
+}
+
+.header-actions {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+/* Grid Layout */
+.dashboard-grid {
+    display: grid;
+    grid-template-columns: 2fr 3fr;
+    /* User requested 2fr 3fr split */
+    gap: 2rem;
+    align-items: start;
+    /* Prevent height stretching if not needed */
+}
+
+@media (max-width: 768px) {
+    .dashboard-grid {
+        grid-template-columns: 1fr;
+        /* Stack columns on smaller screens */
+    }
+}
+
+/* Glassmorphism Cards */
+.glass-card {
+    background: var(--card-bg);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 1px solid var(--card-border);
+    border-radius: 24px;
+    padding: 2rem;
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s ease;
+    overflow: visible;
+    /* Try to allow hover effects to pop out if possible, though table-responsive limits this */
+}
+
+.glass-card:hover {
+    transform: translateY(-5px);
+    border-color: rgba(255, 255, 255, 0.3);
+}
+
+.card-header {
+    font-size: 1.8rem;
+    font-weight: 700;
+    margin-bottom: 1.5rem;
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    color: white;
+}
+
+.card-header-actions {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 2rem;
+}
+
+/* Tables */
+.table-responsive {
+    overflow-x: auto;
+    scrollbar-width: none;
+    /* Firefox */
+    -ms-overflow-style: none;
+    /* IE and Edge */
+    padding: 4px;
+    /* Tiny padding to prevent immediate shadow clipping */
+    margin: -4px;
+    /* Counteract padding */
+}
+
+.table-responsive::-webkit-scrollbar {
+    display: none;
+    /* Chrome, Safari, Opera */
+}
+
+.dashboard-table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0 0.8rem;
+    /* Spacing between rows */
+}
+
+.table-header {
+    text-align: left;
+    padding: 0 1rem 0.5rem 1rem;
+    color: var(--text-dim);
+    font-size: 0.85rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.table-row {
+    background: rgba(255, 255, 255, 0.05);
+    /* Default row bg */
+    transition: all 0.2s ease;
+    border-radius: 16px;
+    /* Rounded rows */
+}
+
+/* This trick makes border-radius work on table rows */
+.table-row td:first-child {
+    border-top-left-radius: 16px;
+    border-bottom-left-radius: 16px;
+}
+
+.table-row td:last-child {
+    border-top-right-radius: 16px;
+    border-bottom-right-radius: 16px;
+}
+
+.table-row:hover {
+    background: rgba(255, 255, 255, 0.15);
+    /* transform: scale(1.01); REMOVED scalling to prevent overflow clipping */
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.table-cell {
+    padding: 1rem 1.5rem;
+    vertical-align: middle;
+}
+
+/* Status Colors & Tags */
+.status-indicator {
+    display: inline-block;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    margin-right: 12px;
+    box-shadow: 0 0 10px currentColor;
+    /* Glowing effect */
+    position: relative;
+    cursor: help;
+}
+
+.status-indicator.is-online {
+    background-color: #22c55e;
+    color: #22c55e;
+}
+
+.status-indicator.is-offline {
+    background-color: #ef4444;
+    color: #ef4444;
+}
+
+/* Status Pill Badge */
+.status-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 6px 16px;
+    border-radius: 50px;
+    font-size: 0.85rem;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    border: 1px solid transparent;
+}
+
+.status-pill.is-active {
+    background: rgba(34, 197, 94, 0.15);
+    color: #4ade80;
+    border-color: rgba(34, 197, 94, 0.5);
+    box-shadow: 0 0 10px rgba(34, 197, 94, 0.1);
+}
+
+.status-pill.is-inactive {
+    background: rgba(239, 68, 68, 0.15);
+    color: #fca5a5;
+    border-color: rgba(239, 68, 68, 0.5);
+}
+
+.status-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background-color: currentColor;
+    box-shadow: 0 0 5px currentColor;
+}
+
+/* Tooltip for Status Indicator */
+.status-indicator:hover::after {
+    content: attr(data-status);
+    position: absolute;
+    bottom: 100%;
+    left: 50%;
+    transform: translateX(-50%);
+    background: rgba(0, 0, 0, 0.8);
+    color: white;
+    padding: 4px 8px;
+    border-radius: 4px;
+    font-size: 0.75rem;
+    white-space: nowrap;
+    margin-bottom: 8px;
+    pointer-events: none;
+    z-index: 10;
+    backdrop-filter: blur(4px);
+}
+
+/* Optional triangle for tooltip */
+.status-indicator:hover::before {
+    content: '';
+    position: absolute;
+    bottom: 100%;
+    left: 50%;
+    transform: translateX(-50%);
+    border-width: 4px;
+    border-style: solid;
+    border-color: rgba(0, 0, 0, 0.8) transparent transparent transparent;
+    margin-bottom: 0px;
+}
+
+/* Buttons */
+.btn {
+    padding: 0.75rem 1.5rem;
+    font-size: 0.95rem;
+    font-weight: 600;
+    border-radius: 9999px;
+    /* Pill shape */
+    cursor: pointer;
+    transition: all 0.3s ease;
+    border: none;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    text-decoration: none;
+    background: rgba(255, 255, 255, 0.1);
+    color: white;
+    backdrop-filter: blur(5px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.btn:hover {
+    background: rgba(255, 255, 255, 0.25);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+/* Primary Button Gradient */
+.btn-primary {
+    background: var(--primary-gradient);
+    border: none;
+    box-shadow: 0 4px 15px rgba(59, 130, 246, 0.4);
+}
+
+.btn-primary:hover {
+    background: linear-gradient(90deg, #0891b2 0%, #2563eb 100%);
+    box-shadow: 0 6px 20px rgba(59, 130, 246, 0.6);
+}
+
+/* Delete Button */
+.btn-delete {
+    background: rgba(239, 68, 68, 0.15);
+    color: #fca5a5;
+    padding: 0.4rem 1rem;
+    font-size: 0.75rem;
+    font-weight: 700;
+    border: 1px solid rgba(239, 68, 68, 0.3);
+    border-radius: 20px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    transition: all 0.2s;
+}
+
+.btn-delete:hover {
+    background: rgba(239, 68, 68, 0.8);
+    color: white;
+    border-color: rgba(239, 68, 68, 1);
+    box-shadow: 0 0 10px rgba(239, 68, 68, 0.4);
+}
+
+/* Video Status Toggle */
+.btn-status-toggle {
+    padding: 0.4rem 1rem;
+    border-radius: 20px;
+    font-size: 0.75rem;
+    font-weight: 700;
+    cursor: pointer;
+    background: rgba(255, 255, 255, 0.1);
+    color: #9ca3af;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    transition: all 0.2s;
+}
+
+.btn-status-toggle.active {
+    background: rgba(34, 197, 94, 0.2);
+    color: #4ade80;
+    border: 1px solid rgba(34, 197, 94, 0.4);
+    box-shadow: 0 0 10px rgba(34, 197, 94, 0.2);
+}
+
+.btn-status-toggle:hover {
+    transform: scale(1.05);
+}
+
+/* Video Status Toggle - Neon Style */
+.neon-text {
+    font-size: 1rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+    cursor: pointer;
+    background: none;
+    border: none;
+    transition: all 0.3s ease;
+    text-transform: uppercase;
+    padding: 0.5rem 1rem;
+}
+
+.neon-text.is-active {
+    color: #fff;
+    text-shadow:
+        0 0 5px #4ade80,
+        0 0 10px #4ade80,
+        0 0 20px #22c55e,
+        0 0 40px #22c55e;
+}
+
+.neon-text.is-inactive {
+    color: rgba(255, 255, 255, 0.3);
+    text-shadow: none;
+}
+
+.neon-text.is-inactive:hover {
+    color: rgba(255, 255, 255, 0.6);
+}
+
+/* Video Thumbnails */
+/* Video Thumbnails */
+.video-thumbnail-container {
+    width: 120px;
+    height: 68px;
+    background: #000;
+    border-radius: 12px;
+    position: relative;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+    overflow: hidden;
+    /* iOS Safari border-radius clipping fix */
+    transform: translateZ(0);
+    -webkit-mask-image: -webkit-radial-gradient(white, black);
+}
+
+.video-thumbnail {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    /* Remove inline-block spacing */
+    transition: transform 0.3s;
+    border-radius: 12px;
+    /* Fail-safe for iOS */
+}
+
+.video-thumbnail:hover {
+    transform: scale(1.1);
+}
+
+/* Modals */
+.modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.6);
+    backdrop-filter: blur(8px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 2000;
+}
+
+.modal-content {
+    background: #1e1b4b;
+    /* Deep Indigo bg for modal */
+    padding: 2.5rem;
+    border-radius: 24px;
+    width: 90%;
+    max-width: 500px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+}
+
+.modal-title {
+    font-size: 1.8rem;
+    font-weight: 700;
+    margin-bottom: 2rem;
+    text-align: center;
+    color: white;
+}
+
+.form-label {
+    display: block;
+    margin-bottom: 0.5rem;
+    color: var(--text-dim);
+    font-size: 0.9rem;
+}
+
+.form-input {
+    width: 100%;
+    padding: 1rem;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 12px;
+    color: white;
+    font-size: 1rem;
+    outline: none;
+    font-family: inherit;
+}
+
+.form-input:focus {
+    border-color: #3b82f6;
+    background: rgba(255, 255, 255, 0.1);
+}
+
+.form-actions {
+    display: flex;
+    gap: 1rem;
+    margin-top: 2rem;
+}
+
+.form-actions .btn {
+    flex: 1;
+    justify-content: center;
+}
+
+/* Spinner */
+.spinner {
+    width: 40px;
+    height: 40px;
+    border: 3px solid rgba(255, 255, 255, 0.1);
+    border-top-color: white;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+    margin: 0 auto;
+}
+
+@keyframes spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+/* Toast */
+.toast-container {
+    position: fixed;
+    bottom: 2rem;
+    left: 50%;
+    transform: translateX(-50%);
+    background: rgba(0, 0, 0, 0.8);
+    backdrop-filter: blur(10px);
+    padding: 1rem 2rem;
+    border-radius: 50px;
+    color: white;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    z-index: 3000;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+/* Media Queries */
+/* Media Queries */
+@media (max-width: 768px) {
+    .dashboard-container {
+        padding: 1rem;
+    }
+
+    /* Fix Title Alignment: Stack header items */
+    .dashboard-header {
+        flex-direction: column;
+        justify-content: center;
+        text-align: center;
+        gap: 1rem;
+    }
+
+    .dashboard-title {
+        text-align: center;
+        margin-bottom: 0.5rem;
+        font-size: 2rem;
+    }
+
+    .header-actions {
+        width: 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 0.75rem;
+    }
+
+    .header-actions .btn {
+        flex: 1 1 auto;
+        min-width: 140px;
+        display: flex;
+        justify-content: center;
+    }
+
+    .dashboard-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .table-header {
+        display: none;
+    }
+
+    .table-row {
+        display: flex;
+        flex-direction: column;
+        padding: 1.5rem;
+        margin-bottom: 1.5rem;
+        /* Space between rows */
+        gap: 1.5rem;
+        /* Internal gap between Mobile "Cells" */
+    }
+
+    .table-row td:first-child,
+    .table-row td:last-child {
+        border-radius: 16px;
+    }
+
+    .table-cell {
+        padding: 0;
+        width: 100%;
+        display: flex;
+        /* Make cell a flex container */
+        flex-direction: column;
+        align-items: center;
+        /* Center content horizontally */
+        border: none !important;
+    }
+
+    /* Cell Content Wrappers - Direct children of TD (which has class .table-cell) */
+    .table-cell>div,
+    .table-row td>div {
+        display: flex;
+        width: 100%;
+        justify-content: center;
+        align-items: center;
+        gap: 1rem;
+    }
+
+    /* First Cell Content (Video/Reader Name) -> Stack Column */
+    .table-row td:first-child>div {
+        flex-direction: column !important;
+        text-align: center;
+    }
+
+    /* Last Cell Content (Actions/Status) -> Row (Side-by-side) */
+    .table-row td:last-child>div {
+        flex-direction: row !important;
+        /* Force row */
+        flex-wrap: wrap;
+    }
+
+    /* Fix Video Thumbnails */
+    .video-thumbnail-container {
+        width: 100%;
+        height: auto;
+        aspect-ratio: 16/9;
+        margin: 0 auto;
+        max-width: 300px;
+    }
+}
+
+@media (max-width: 480px) {
+    .dashboard-container {
+        padding: 0.5rem;
+    }
+
+    .dashboard-title {
+        font-size: 1.8rem;
+    }
+
+    .glass-card {
+        padding: 1rem;
+        border-radius: 16px;
+    }
+
+    .btn {
+        padding: 0.6rem 0.8rem;
+        font-size: 0.85rem;
+    }
+}

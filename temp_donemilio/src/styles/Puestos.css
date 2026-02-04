@@ -1,0 +1,9 @@
+.puestos-page .puestos-table-wrap { overflow: auto; }
+.puestos-page .puestos-table thead th {
+  font-weight: 700;
+  color: #475569;
+  border-bottom-color: var(--nox-border);
+}
+.puestos-page .puestos-table tbody td { vertical-align: middle; }
+.puestos-page .text-truncate { max-width: 360px; }
+.puestos-page .btn.btn-sm { border-radius: 8px; }

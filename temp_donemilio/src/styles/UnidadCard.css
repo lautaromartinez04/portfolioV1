@@ -1,0 +1,25 @@
+.collapse-container {
+  overflow: hidden;
+  transition: max-height 0.35s ease;
+}
+
+.collapse-container.collapsed {
+  max-height: 0;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.collapse-container.expanded {
+  max-height: 500px; /* ajustá si tenés muchas filas */
+  opacity: 1;
+}
+
+.transition-icon {
+  transition: transform 0.25s ease;
+}
+.toggle-btn i.fa-chevron-down {
+  transform: rotate(0deg);
+}
+.toggle-btn i.fa-chevron-right {
+  transform: rotate(90deg);
+}

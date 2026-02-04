@@ -1,0 +1,166 @@
+/* src/styles/ofertasA4.css */
+@import url('https://fonts.googleapis.com/css2?family=Hedvig+Letters+Serif:opsz@12..24&family=Lexend:wght@100..900&family=Permanent+Marker&family=Racing+Sans+One&family=Special+Elite&display=swap');
+
+@font-face {
+    font-family: "Made Tommy";
+    src: url("../media/MADE_TOMMY_Regular_PERSONAL_USE.otf") format("opentype");
+}
+
+@font-face {
+    font-family: "protest riot";
+    src: url("../media/ProtestRiot-Regular.ttf") format("opentype");
+}
+
+@font-face {
+    font-family: "Aptos black";
+    src: url("../media/aptos-balck.ttf") format("opentype");
+}
+
+/* Wrapper específico A4 */
+.OfertaA4-previewWrapper {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Página A4 */
+.OfertaA4-page {
+    position: relative;
+    width: 210mm;
+    height: 297mm;
+    border: 1px solid #ccc;
+    box-sizing: border-box;
+}
+
+/* Fondo A4 */
+.OfertaA4-bg {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 210mm;
+    height: 297mm;
+    object-fit: cover;
+    z-index: 0;
+}
+
+/* Textos A4 */
+.OfertaA4-handle-brand,
+.OfertaA4-handle-desc,
+.OfertaA4-handle-price {
+    position: absolute;
+    z-index: 1;
+    cursor: move;
+    text-align: center;
+}
+
+/* Tipografías A4 */
+.OfertaA4-text-brand {
+    font-family: "Made Tommy", cursive !important;
+    color: #000000 !important;
+}
+
+.OfertaA4-text-description {
+    font-family: "Lexend", sans-serif !important;
+    color: #000000 !important;
+}
+
+.OfertaA4-text-price {
+    font-family: "protest riot", cursive !important;
+    color: #000000 !important;
+}
+
+.OfertaA4-text-price-legend {
+    font-family: "Lexend", sans-serif !important;
+    color: #000000 !important;
+}
+
+/* Leyenda de promo condicional */
+.oferta__promo-legend {
+    margin-top: 6px;
+    font-size: clamp(12px, 2.1vw, 18px);
+    line-height: 1.2;
+    font-weight: 700;
+    padding: 6px 10px;
+    border: 2px dashed #000;
+    /* estilo “promo” */
+    border-radius: 10px;
+    display: inline-block;
+    letter-spacing: 0.3px;
+    background: rgba(255, 255, 255, 0.8);
+    /* para no perderse en la plantilla */
+}
+
+/* Controles A4 */
+.OfertaA4-controls {
+    width: 300px;
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    font-family: "Lexend", sans-serif !important;
+}
+
+
+.OfertaA4-editBox {
+    border: 2px solid #e42413;
+    padding: 8px;
+    border-radius: 5px;
+}
+
+.OfertaA4-editBox input,
+.OfertaA4-editBox textarea {
+    width: 100%;
+    padding: 4px;
+    border: 1px solid #ccc;
+}
+
+/* Botón imprimir A4 */
+.OfertaA4-printBtn {
+    margin-top: auto;
+    padding: 10px 20px;
+    background-color: #e42413;
+    color: #fff;
+    border: 2px solid #e42413;
+    border-radius: 5px;
+    cursor: pointer;
+    font-family: "Lexend", sans-serif;
+    font-weight: bolder;
+    transition: background-color 0.2s ease-in-out, color 0.2s ease-in-out;
+}
+
+.OfertaA4-printBtn:hover {
+    background-color: #fff;
+    color: #e42413;
+}
+
+/* Ocultar controles al imprimir */
+@media print {
+    @page {
+        size: A4 portrait;
+        margin: 0;
+    }
+
+    .OfertaA4-backButton {
+        display: none !important;
+    }
+
+    /* ya tenías esto para los controles */
+    .OfertaA4-controls {
+        display: none !important;
+    }
+
+    .OfertaA4-previewWrapper {
+        align-items: flex-start;
+    }
+
+    .OfertaA4-page {
+        border: none;
+        transform: scale(1.16);
+        transform-origin: top center;
+    }
+
+    .OfertaA4-bg {
+        display: none !important;
+    }
+}

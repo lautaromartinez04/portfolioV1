@@ -1,0 +1,31 @@
+.BackButton{
+    color: #e42413;
+    cursor: pointer;
+    border: #e42413 2px solid;
+    padding: 0.5rem;
+    font-size: 15px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background-color: transparent;
+    font-family: "lexend";
+    font-weight: bolder;
+    text-decoration: none;
+    position: fixed;
+    top: 1rem;
+    left: 1rem;
+    transition: all 0.3s ease-in-out;
+    z-index: 9999;
+}
+
+.BackButton:hover{
+    background-color: #e42413;
+    color: white;
+    transition: all 0.3s ease-in-out;
+}
+
+.BackButton:focus{
+    outline: none;
+}

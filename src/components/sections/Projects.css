@@ -1,0 +1,200 @@
+/* Projects Section Container */
+.projects-section {
+    padding: 4rem 2rem;
+    min-height: 80vh;
+    background: linear-gradient(to bottom, #0f172a, #1e293b);
+    /* Rich dark slate gradient */
+    color: #fff;
+    position: relative;
+}
+
+.section-title {
+    font-size: 3rem;
+    font-weight: 800;
+    /* Ensuring extra bold */
+    margin-bottom: 3rem;
+    text-transform: uppercase;
+    letter-spacing: 4px;
+    /* Slightly wider */
+    text-align: center;
+    /* font-family inherited is Lexend */
+    position: relative;
+    z-index: 50;
+}
+
+/* Animated Title Styles */
+.animated-title {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 0.2rem;
+}
+
+.title-char {
+    color: rgba(255, 255, 255, 0.3);
+    /* More visible base state */
+    position: relative;
+    font-weight: 800;
+    /* transition: color 0.3s ease; --/ REMOVED */
+    /* animation: lightUp 3s infinite ease-in-out; --/ REMOVED */
+}
+
+/* @keyframes lightUp removed */
+
+/* Projects Grid/List Container */
+.projects-container {
+    display: flex;
+    flex-direction: column;
+    gap: 3rem;
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 1rem;
+    /* minimal padding */
+}
+
+/* Individual Project Card - Horizontal Layout */
+.project-card {
+    display: flex;
+    flex-direction: row;
+    background: rgba(255, 255, 255, 0.05);
+    /* Glassmorphism light */
+    border-radius: 15px;
+    /* overflow: hidden; -- REMOVED to allow pop-out */
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    min-height: 300px;
+    /* Allow expansion */
+    height: auto;
+    position: relative;
+    /* Context for z-index */
+    z-index: 1;
+}
+
+.project-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.5);
+    background: rgba(255, 255, 255, 0.08);
+    z-index: 10;
+    /* Bring forward on hover */
+}
+
+/* Left Image Side */
+/* Left Image Side */
+.project-card-image {
+    width: 40%;
+    /* Reduced width to give space */
+    flex-shrink: 0;
+    /* overflow: hidden; -- REMOVED */
+    display: flex;
+    /* Center the icon */
+    justify-content: center;
+    align-items: center;
+    padding: 1rem;
+}
+
+.project-card-image img {
+    width: auto;
+    height: auto;
+    max-width: 80%;
+    max-height: 80%;
+    object-fit: contain;
+    /* Don't crop icons */
+    transition: all 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
+    /* Bouncy transition */
+    filter: drop-shadow(0 10px 10px rgba(0, 0, 0, 0.3));
+}
+
+.project-card:hover .project-card-image img {
+    transform: scale(1.3) translateY(-10px) rotate(-5deg);
+    /* Pop out effect */
+    filter: drop-shadow(0 20px 20px rgba(0, 0, 0, 0.5));
+}
+
+/* Right Info Side */
+.project-card-info {
+    width: 50%;
+    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.project-title {
+    font-size: 2rem;
+    font-weight: bold;
+    margin-bottom: 1rem;
+    color: #fff;
+}
+
+.project-description {
+    font-size: 1rem;
+    color: #ccc;
+    margin-bottom: 1.5rem;
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.project-techs {
+    display: flex;
+    gap: 0.5rem;
+    margin-bottom: 1.5rem;
+    flex-wrap: wrap;
+}
+
+
+
+.btn-view-project {
+    display: inline-block;
+    padding: 0.8rem 1.5rem;
+    background-color: #007bff;
+    /* Accent color */
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+.btn-view-project:hover {
+    background-color: #0056b3;
+}
+
+/* Responsive Styles */
+@media (max-width: 991px) {
+
+    /* Tablets and smaller */
+    .project-card {
+        height: auto;
+        /* Allow auto height for stacking */
+    }
+}
+
+@media (max-width: 768px) {
+
+    /* Mobile */
+    .project-card {
+        flex-direction: column;
+        height: auto;
+    }
+
+    .project-card-image {
+        width: 100%;
+        height: 200px;
+        /* Fixed height for image on mobile */
+    }
+
+    .project-card-info {
+        width: 100%;
+        padding: 1.5rem;
+    }
+
+    .section-title {
+        font-size: 2rem;
+    }
+}

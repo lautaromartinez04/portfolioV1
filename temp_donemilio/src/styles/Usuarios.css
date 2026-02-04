@@ -1,0 +1,12 @@
+.usuarios-page .usuarios-table-wrap { overflow: auto; }
+.usuarios-page .usuarios-table thead th {
+  font-weight: 700;
+  color: #475569;
+  border-bottom-color: var(--nox-border);
+}
+.usuarios-page .usuarios-table tbody td {
+  vertical-align: middle;
+}
+.usuarios-page .btn.btn-sm {
+  border-radius: 8px;
+}

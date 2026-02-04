@@ -1,0 +1,8 @@
+# Sub-projects (SPAs)
+/projects/lactilog_demo/*    /projects/lactilog_demo/index.html    200
+/projects/app-precios/*      /projects/app-precios/index.html      200
+/projects/app-lectores/*     /projects/app-lectores/index.html     200
+/projects/don-emilio-cvs/*   /projects/don-emilio-cvs/index.html   200
+
+# Main App (SPA)
+/*                           /index.html                           200

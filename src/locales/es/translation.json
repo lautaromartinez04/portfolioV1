@@ -1,0 +1,258 @@
+{
+    "navbar": {
+        "title": "Portfolio"
+    },
+    "home": {
+        "welcome": "Hola, soy Lautaro. Bienvenido a mi portfolio."
+    },
+    "about": {
+        "name": "Lautaro Martínez",
+        "role": "Programador",
+        "description1": "Me apaciona la programación y estoy en busca de un nuevo trabajo. Recibido de Tecnico Uviversitario en Programacion y en constante crecimiento y aprendizaje en el mundo de las paginas y aplicaciones web.",
+        "description2": "Me considero una persona responsable y ordenada, con muchas ganas de seguir aprendiendo y creciendo profesionalmente en el mundo del desarrollo de paginas y aplicaciones web.",
+        "locationLabel": "Ubicación",
+        "location": "Villa Nueva, Córdoba, Argentina",
+        "photoAlt": "Foto de perfil de Lautaro Martínez"
+    },
+    "projects": {
+        "title": "Mis Proyectos",
+        "viewMore": "Ver Detalles",
+        "notFound": "Proyecto No Encontrado",
+        "backHome": "Volver al Inicio",
+        "back": "Volver",
+        "visit": "Visitar Proyecto",
+        "comingSoon": "Próximamente"
+    },
+    "appPrecios": {
+        "title": "App de Precios",
+        "description": "Una aplicación de escritorio para gestión de precios, portada a web. Simula el comportamiento original de Electron con datos de prueba."
+    },
+    "lactalog": {
+        "title": "LactaLog",
+        "description": "Sistema de gestión logística y análisis de calidad para la industria láctea. Incluye modo demo interactivo."
+    },
+    "appLectores": {
+        "title": "App Lectores",
+        "description": "Aplicación de consulta de precios y verificación de productos. Interfaz interactiva con simulación de escaneo y gestión de contenido multimedia."
+    },
+    "lactilogInfo": {
+        "hero": {
+            "title": "LactiLog",
+            "description": "La solución definitiva para la trazabilidad en la industria láctea. Desde el tambo hasta el laboratorio, control total de cada litro.",
+            "demo": "Demo",
+            "back": "Volver"
+        },
+        "feature1": {
+            "title": "1. Control Panorámico",
+            "description": "Un Dashboard centralizado para ver el estado de todos los transportes en tiempo real. Visualiza métricas clave y alertas de anomalías al instante."
+        },
+        "feature2": {
+            "title": "2. Gestión de Transportes",
+            "description": "Registro detallado de camiones y choferes. Monitorea temperaturas, litros y tiempos de entrega. Detecta automáticamente si la temperatura supera los límites permitidos."
+        },
+        "feature3": {
+            "title": "3. Calidad de Laboratorio",
+            "description": "Ingreso y validación de análisis de muestras. (Grasa, Proteína, Antibióticos). El sistema bloquea o alerta sobre lotes que no cumplen con los estándares de calidad."
+        },
+        "cta": {
+            "title": "Vive la experiencia completa",
+            "text": "Accede al entorno de demostración y prueba todas las funcionalidades como si fueras un usuario real.",
+            "button": "Demo"
+        }
+    },
+    "appPreciosInfo": {
+        "hero": {
+            "title": "App de Precios",
+            "description": "Gestión inteligente de precios y cartelería para retail. Sincronización en tiempo real entre góndola y sistema central.",
+            "demo": "Demo",
+            "back": "Volver"
+        },
+        "feature1": {
+            "title": "1. Escaneo Instantáneo",
+            "description": "Utiliza la cámara del dispositivo o un lector de códigos de barra para identificar productos al instante. Visualiza precios actualizados, stock y promociones vigentes en un segundo."
+        },
+        "feature2": {
+            "title": "2. Cartelería Automática",
+            "description": "¿Cambio de precio? Genera letreros y etiquetas listas para imprimir con un solo clic. Formatos A4, A5 y etiquetas de góndola estandarizadas."
+        },
+        "feature3": {
+            "title": "3. Control Centralizado",
+            "description": "Consulta los cambios de precios relacionados a una fecha especificada. Genera Excel y PDF con los precios de todos los productos de los cuales se hicieron cambios."
+        },
+        "cta": {
+            "title": "Simplifica tu gestión de precios",
+            "text": "Prueba la herramienta que ahorra horas de trabajo manual en las sucursales.",
+            "button": "Demo"
+        }
+    },
+    "appLectoresInfo": {
+        "hero": {
+            "title": "App Lectores",
+            "description": "Terminales de autoconsulta inteligentes. Gestión centralizada de dispositivos, precios y publicidad digital.",
+            "demo": "Demo",
+            "back": "Volver"
+        },
+        "feature1": {
+            "title": "1. Monitoreo de Red",
+            "description": "Visualiza en tiempo real el estado de todos los terminales. Identifica rápidamente qué lectores están online (verdes) y cuáles requieren atención (rojos)."
+        },
+        "feature2": {
+            "title": "2. Señalización Digital",
+            "description": "Maximiza el impacto de tus terminales. Cuando no se usan, se convierten automáticamente en pantallas publicitarias dinámicas. Atrae clientes con ofertas y promociones visuales."
+        },
+        "feature3": {
+            "title": "3. Gestión de Contenidos",
+            "description": "Panel administrativo intuitivo para cargar y programar videos e imágenes. Asigna contenido específico a grupos de sucursales o terminales individuales."
+        },
+        "feature4": {
+            "title": "4. Auditoría en Tiempo Real",
+            "description": "Mira qué están consultando tus clientes en este momento. Un feed en vivo de las últimas lecturas de códigos de barra en cada terminal."
+        },
+        "cta": {
+            "title": "Potencia tu punto de venta",
+            "text": "Descubre cómo una red de lectores inteligentes puede mejorar tus ventas.",
+            "button": "Demo"
+        }
+    },
+    "nox": {
+        "title": "Nox - Sistema de Gestión Integral",
+        "description": "Sistema completo de gestión (ERP/POS) con control de stock en tiempo real, múltiples sucursales y reportes avanzados.",
+        "hero": {
+            "description": "Nox es la solución definitiva para la gestión de negocios y hasta la fecha mi mejor proyecto en cuanto a complejidad y funcionamiento. Combina un punto de venta intuitivo con un potente sistema de administración de inventario, usuarios y finanzas en tiempo real.",
+            "back": "Volver al Portafolio"
+        },
+        "features": {
+            "1": {
+                "title": "Seguridad y Roles",
+                "desc": "Autenticación robusta basada en roles, permitiendo vistas y permisos personalizados para cada tipo de usuario."
+            },
+            "2": {
+                "title": "Punto de Venta Intuitivo",
+                "desc": "POS diseñado para la agilidad, permitiendo ventas rápidas y sin fricción."
+            },
+            "3": {
+                "title": "Ventas y Stock Real-time",
+                "desc": "Control de stock descontado al instante, selección de clientes y múltiples métodos de pago con impresión de tickets."
+            },
+            "4": {
+                "title": "Dashboard Diario",
+                "desc": "Panel de control enfocado en el día a día: ingresos, stock crítico, flujo de caja y márgenes de ganancia."
+            },
+            "5": {
+                "title": "Control Visual de Productos",
+                "desc": "Gestión de inventario con imágenes. El stock se sincroniza en tiempo real entre todos los terminales conectados."
+            },
+            "6": {
+                "title": "Gestión de Precios Avanzada",
+                "desc": "Cálculo automático de precios finales basado en costos y márgenes de ganancia deseados, con soporte para decimales precisos."
+            },
+            "7": {
+                "title": "Visor de Ventas en Vivo",
+                "desc": "Monitoreo en tiempo real de las operaciones que se están realizando en el negocio."
+            },
+            "8": {
+                "title": "Historial Detallado",
+                "desc": "Registro completo de ventas con opciones de reimpresión de tickets y auditoría."
+            },
+            "9": {
+                "title": "Gestión de Devoluciones",
+                "desc": "Sistema flexible de devoluciones que permite decidir si la mercadería reingresa o no al stock (mermas vs errores)."
+            },
+            "10": {
+                "title": "Reportes Inteligentes",
+                "desc": "Análisis de ganancias exactas, productos de alta/baja rotación y reportes por rangos de fecha ajustables."
+            },
+            "11": {
+                "title": "Configuración y Branding",
+                "desc": "Personalización completa del servidor, impresoras y marca de la empresa (logo y datos)."
+            }
+        }
+    },
+    "donEmilioCVs": {
+        "title": "Gestor de CVs",
+        "description": "Plataforma para la gestión de recursos humanos y postulaciones. Dashboard administrativo para seguimiento de candidatos y ofertas laborales."
+    },
+    "donEmilioCVsInfo": {
+        "hero": {
+            "description": "Una solución integral para digitalizar el proceso de selección de personal. Desde la postulación online hasta la decisión final, centralizando toda la información en un solo lugar.",
+            "demo": "Demo",
+            "back": "Volver"
+        },
+        "feature1": {
+            "title": "1. Portal de Postulantes",
+            "description": "Interfaz clara y sencilla donde los candidatos pueden cargar sus datos personales y adjuntar su CV en formato PDF. Validación automática de campos y confirmación de envío."
+        },
+        "feature2": {
+            "title": "2. Dashboard de RRHH",
+            "description": "Vista administrativa centralizada. Filtra postulaciones por puesto, estado (pendiente, entrevista, rechazado) y fecha. Visualización rápida de perfiles para agilizar el proceso de selección."
+        },
+        "feature3": {
+            "title": "3. Gestión de Decisiones",
+            "description": "Registro detallado de acciones. Los usuarios autenticados pueden cambiar el estado de las postulaciones, dejando constancia de quién tomó la decisión y los motivos, garantizando transparencia en el proceso."
+        },
+        "cta": {
+            "title": "Optimiza tu selección de talento",
+            "text": "Prueba la demo y mira cómo puedes simplificar la gestión de CVs.",
+            "button": "Demo"
+        }
+    },
+    "grupoMharnes": {
+        "title": "Grupo MHARNES",
+        "description": "Tambo modelo dedicado a la producción láctea bajo prácticas responsables."
+    },
+    "mharnesInfo": {
+        "hero": {
+            "title": "Grupo MHARNES",
+            "description": "Un tambo modelo que lidera con compromiso el motor productivo más importante del país. Producción láctea bajo prácticas responsables y tecnología de vanguardia.",
+            "demo": "visitar sitio web",
+            "back": "Volver"
+        },
+        "feature1": {
+            "title": "Presencia Digital Corporativa",
+            "description": "Desarrollo de una identidad web sólida que refleja la innovación y el liderazgo de Grupo MHARNES en el sector lácteo. Un diseño limpio y profesional que comunica eficazmente la propuesta de valor de la empresa."
+        },
+        "feature2": {
+            "title": "Tecnología Multiidioma",
+            "description": "Implementación de i18next para una traducción instantánea y fluida. Permite a visitantes internacionales acceder a la información en su idioma nativo sin recargas de página, ampliando el alcance global de la empresa."
+        },
+        "feature3": {
+            "title": "Visitas Guiadas Educativas",
+            "description": "Gestión integral de visitas institucionales para colegios, universidades y empresas. El sitio facilita la difusión de estas experiencias inmersivas donde se da a conocer el funcionamiento de un tambo modelo."
+        },
+        "feature4": {
+            "title": "Testimonios y Comunidad",
+            "description": "Sección dedicada a los comentarios y experiencias de los visitantes. Un espacio para compartir el impacto positivo de las visitas y fortalecer la conexión con la comunidad educativa y empresarial."
+        },
+        "feature5": {
+            "title": "Gestión de Contacto",
+            "description": "Formulario optimizado para la coordinación de visitas guiadas y consultas generales. Simplifica el proceso de comunicación entre las instituciones interesadas y el equipo de relaciones públicas. ademas cuenta con un boton de como llegar al tambo desde google maps para facilitar la llegada de los visitantes."
+        },
+        "cta": {
+            "title": "Visita el sitio web",
+            "text": "Conoce más sobre Grupo MHARNES y sus prácticas responsables.",
+            "button": "Visitar sitio web"
+        }
+    },
+    "trustedCompanies": {
+        "title": "Empresas que confían en mí"
+    },
+    "companyDetail": {
+        "relatedProjects": "Proyectos Relacionados",
+        "noProjects": "No hay proyectos listados para esta empresa.",
+        "back": "Volver al Inicio",
+        "notFound": "Empresa no encontrada",
+        "donemilio": {
+            "description": "Supermercado mayorista líder que confía en nuestras soluciones para la gestión de precios y la experiencia del cliente."
+        },
+        "mharnes": {
+            "description": "Tambo modelo comprometido con la innovación y prácticas de producción responsables."
+        },
+        "duyamis": {
+            "description": "Socio estratégico en logística y análisis de calidad para la industria láctea."
+        }
+    },
+    "footer": {
+        "contactMe": "Contáctame",
+        "rights": "Todos los derechos reservados"
+    }
+}

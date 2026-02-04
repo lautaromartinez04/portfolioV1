@@ -1,0 +1,118 @@
+.app-topbar{
+  position:sticky; top:0; z-index:1030;
+  height:var(--topbar-h);
+  background:var(--nox-card);
+  border-bottom:1px solid var(--nox-border);
+  display:flex; align-items:center; justify-content:space-between;
+  padding:0 16px; box-shadow: var(--shadow);
+}
+
+/* pill de usuario expandible en el lugar */
+.user-pill{
+  position: relative;
+  background:#f8fafc;
+  border:1px solid #e5e7eb;
+  border-radius:12px;
+  padding:4px 10px;
+  white-space:nowrap;
+}
+
+.user-pill.open{ max-height: 120px; }
+
+.user-pill__header{
+  display:flex; align-items:center; gap:8px;
+  background:transparent; border:0; padding:0; cursor:pointer;
+}
+.user-pill .chevron{ transition: transform .15s ease; }
+.user-pill .chevron.rot{ transform: rotate(180deg); }
+
+.user-pill__body{ padding-top:4px; }
+.user-pill__body .btn-link{
+  text-decoration:none; font-weight:600;
+}
+.user-pill__body .btn-link:hover{ text-decoration:underline; }
+
+.chevron{ transition: transform .15s ease; }
+.chevron.rot{ transform: rotate(180deg); }
+
+/* panel flotante (no mueve el header) */
+.user-panel{
+  position:absolute;
+  right:0;
+  top:calc(100% + 8px);
+  min-width: 180px;
+  background:#fff;
+  border:1px solid var(--nox-border);
+  border-radius:12px;
+  box-shadow: var(--shadow);
+  padding:8px;
+  opacity:0;
+  transform: translateY(-6px);
+  pointer-events:none;
+  transition: opacity .15s ease, transform .15s ease;
+  z-index: 1040;
+  min-width: 206.14px;
+}
+.user-panel.show{
+  opacity:1;
+  transform: translateY(0);
+  pointer-events:auto;
+}
+
+/* botón “cerrar sesión” */
+.dropdown-item-danger{
+  display:block;
+  width:100%;
+  text-align:left;
+  background:transparent;
+  border:0;
+  padding:8px 10px;
+  border-radius:8px;
+  color:#dc2626;
+  font-weight:600;
+}
+.dropdown-item-danger:hover{
+  background: #fee2e2;
+}
+
+/* Indicador de sección (derecha) */
+/* en styles/Topbar.css */
+.topbar-title{
+  letter-spacing: .2px;
+}
+
+
+/* Contenedor del icono para poder posicionar el badge */
+.topbar-icon-wrap {
+  position: relative;
+  display: inline-flex;
+  width: 38px;
+  height: 38px;
+  align-items: center;
+  justify-content: center;
+  border-radius: 10px;
+  border: 1px solid #e5e7eb;
+  background: #fafafa;
+}
+
+.topbar-icon {
+  font-size: 18px;
+  color: #374151;
+}
+
+/* Badge numerito */
+.counter-badge {
+  position: absolute;
+  top: -6px;
+  right: -6px;
+  min-width: 18px;
+  height: 18px;
+  padding: 0 5px;
+  border-radius: 999px;
+  font-size: 11px;
+  line-height: 18px;
+  color: #fff;
+  background: #ef4444;
+  text-align: center;
+  box-shadow: 0 1px 4px rgba(0,0,0,.18);
+}

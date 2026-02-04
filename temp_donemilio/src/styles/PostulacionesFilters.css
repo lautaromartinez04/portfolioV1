@@ -1,0 +1,9 @@
+.post-filters {
+  border-radius: var(--radius);
+  border: 1px solid var(--nox-border);
+  background: #fff;
+  box-shadow: var(--shadow);
+}
+.post-filters .form-label { font-weight: 600; color: #475569; }
+
+

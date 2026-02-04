@@ -1,0 +1,95 @@
+.generar-cartel {
+  font-family: "Lexend", sans-serif;
+}
+
+.generar-cartel-title {
+  color: #dc2626;
+  margin-bottom: 16px;
+  text-align: center;
+  font-size: 60px;
+  font-weight: bold;
+}
+
+.generar-cartel-title2{
+  color: #dc2626;
+  margin-bottom: 16px;
+  text-align: center;
+  font-size: 40px;
+  font-weight: bold;
+}
+
+.generar-cartel-form {
+  border: 1px solid #e2e8f0;
+  padding: 16px;
+  border-radius: 8px;
+}
+
+.generar-cartel-label {
+  display: flex;
+  flex-direction: column;
+  font-weight: 500;
+  gap: 4px;
+}
+
+.generar-cartel-input,
+.generar-cartel-select {
+  padding: 8px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+}
+
+.generar-cartel-buttons .btn {
+  padding: 8px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.btn-primary {
+  background: #dc2626;
+  color: white;
+  border: none;
+}
+
+.generar-cartel-button{
+  background: #dc2626;
+  color: white;
+  border: 2px solid #dc2626;
+  padding: 8px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.generar-cartel-button:hover{
+  background: #ffffff;
+  color: #dc2626;
+  border: #dc2626 2px solid;
+  padding: 8px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.btn-secondary {
+  background: #e2e8f0;
+  color: #1e293b;
+  border: none;
+}
+
+.generar-cartel-error {
+  margin-top: 8px;
+}
+
+.generar-cartel-preview {
+  margin-top: 16px;
+  padding: 12px;
+  border-radius: 6px;
+}
+
+.generar-cartel-oferta {
+  color: #dc2626;
+  font-weight: bold;
+}
+
+.generar-cartel-promo {
+  color: #059669;
+  font-weight: bold;
+}

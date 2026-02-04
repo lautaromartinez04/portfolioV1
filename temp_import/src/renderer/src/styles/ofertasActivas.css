@@ -1,0 +1,195 @@
+/* src/styles/ofertasActivas.css */
+.ofertasH1 {
+  color: #e42413;
+  text-align: center;
+  font-size: 40px;
+  font-weight: bold;
+  font-family: 'Lexend', sans-serif;
+  margin-bottom: 16px;
+  width: 100%;
+}
+
+.ofertas-container {
+  padding: 16px;
+  box-sizing: border-box;
+  max-height: 100vh;
+  overflow-y: auto;
+}
+
+.ofertas-form {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.ofertas-error {
+  color: red;
+  margin-bottom: 16px;
+  text-align: center;
+}
+
+.ofertasFecha {
+  padding: 0.45rem;
+  border: 2px solid #e42413;
+  border-radius: 10px 0 0 10px;
+  font-family: 'Lexend', sans-serif;
+  font-weight: bold;
+  color: #e42413;
+}
+
+.ofertasFecha:focus {
+  outline: none;
+}
+
+.ofertasButton {
+  color: #e42413;
+  cursor: pointer;
+  border: 2px solid #e42413;
+  padding: 0.5rem;
+  border-radius: 0 10px 10px 0;
+  background: transparent;
+  font-family: 'Lexend', sans-serif;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.ofertasButton:hover {
+  background-color: #e42413;
+  color: #fff;
+}
+
+.ofertas-tabs {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.tab-button {
+  padding: 6px 16px;
+  border: 2px solid #e42413;
+  background: transparent;
+  color: #e42413;
+  font-family: 'Lexend', sans-serif;
+  cursor: pointer;
+  border-radius: 10px;
+  transition: 0.3s;
+}
+.tab-button:hover,
+.tab-button.active {
+  background: #e42413;
+  color: #fff;
+}
+.tab-button:focus {
+  outline: none;
+}
+.ofertas-section {
+  margin: 0 auto;
+  width: 100%;
+}
+
+.ofertas-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.ofertas-table th,
+.ofertas-table td {
+  border: 1px solid #ddd;
+  padding: 6px;
+  text-align: center;
+}
+
+.ofertas-table th {
+  background: #f7f7f7;
+  font-weight: bold;
+}
+
+.text-start {
+  text-align: left;
+}
+
+.line-through {
+  text-decoration: line-through;
+  font-weight: bolder;
+}
+
+.bolder {
+  font-weight: bolder;
+}
+
+.badge-notif {
+  background-color: red;
+  color: white;
+  font-size: 0.7rem;
+  padding: 2px 6px;
+  margin-left: 6px;
+  border-radius: 12px;
+  font-weight: bold;
+  vertical-align: middle;
+}
+
+/* Contenedor tabs + buscador en una línea */
+.ofertas-tabs-search-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+/* Input de búsqueda con borde izquierdo redondeado */
+.ofertasSearchInput-inline {
+  padding: 0.45rem;
+  border: 2px solid #e42413;
+  border-radius: 10px 0 0 10px;
+  font-family: 'Lexend', sans-serif;
+  font-weight: bolder;
+  color: #545454;
+}
+
+/* Select con borde derecho redondeado */
+.ofertasSearchSelect-inline {
+  padding: 0.45rem;
+  border: 2px solid #e42413;
+  border-radius: 0 10px 10px 0;
+  font-family: 'Lexend', sans-serif;
+  font-weight: bolder;
+  color: #e42413;
+  padding: 8.25px;
+}
+
+/* Ajuste hover/focus */
+.ofertasSearchInput-inline:focus,
+.ofertasSearchSelect-inline:focus {
+  outline: none;
+  border-color: #e42413;
+  color: #e42413;
+}
+
+.ofertas-Print-Btn{
+  background-color: #fff;
+  color: #e42413;
+  border: 2px solid #e42413;
+  padding : 2px 10px;
+  cursor: pointer;
+  border-radius: 5px;
+  font-family: "lexend" !important;
+  font-weight: bolder;
+  transition: all 0.2s ease-in-out;
+}
+
+.ofertas-Print-Btn:hover{
+  background-color: #e42413;
+  color: #fff;
+  border: #e42413 2px solid;
+  cursor: pointer;
+  border-radius: 5px;
+  transition: all 0.2s ease-in-out;
+}
+
+.ofertas-Print-Btn:focus{
+  outline: none;
+}
+
+/* ====== PRINT TIGHT ====== */

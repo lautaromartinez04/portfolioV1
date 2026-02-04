@@ -1,0 +1,21 @@
+.modal-backdrop-custom{
+  position: fixed; inset: 0;
+  background: rgba(0,0,0,.25);
+  display: grid; place-items: center;
+  z-index: 1050;
+}
+.modal-card{
+  width: 100%;
+  max-width: 520px;
+  background: #fff;
+  border: 1px solid var(--nox-border);
+  border-radius: 14px;
+  box-shadow: var(--shadow);
+  overflow: hidden;
+}
+.modal-header{
+  display:flex; align-items:center; justify-content:space-between;
+  padding: 12px 14px; border-bottom: 1px solid var(--nox-border);
+}
+.modal-body{ padding: 14px; }
+.modal-footer{ padding: 12px 14px; border-top: 1px solid var(--nox-border); }

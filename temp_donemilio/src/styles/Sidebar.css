@@ -1,0 +1,42 @@
+.app-sidebar{
+  width:var(--sidebar-w);
+  background:var(--nox-card);
+  border-right:1px solid var(--nox-border);
+  position:sticky; top:0; height:100vh; z-index:1020;
+  transition: width .18s ease;
+}
+
+/* Colapsado por defecto; expande al hover */
+.sidebar-collapsed .app-sidebar{ width:var(--sidebar-w-collapsed); }
+.sidebar-collapsed .app-sidebar:hover{ width:var(--sidebar-w); }
+
+/* contenedor y links */
+.sidebar-inner{ padding:12px 10px; }
+.app-sidebar .nav-link{
+  color:#1f2430 !important;
+  text-decoration:none !important;
+  display:flex; align-items:center; gap:12px;
+  padding:10px 12px; border-radius:10px;
+  transition: background .15s ease, color .15s ease;
+}
+.app-sidebar .nav-link:hover{ background:#f2f5ff; }
+.app-sidebar .nav-link.active{
+  background:rgba(81,112,255,.12);
+  color:#1b2a7a !important;
+  box-shadow: inset 3px 0 0 var(--nox-primary);
+}
+.sidebar-icon{ font-size:18px; width:28px; text-align:center; color:#475569; }
+
+/* ocultar labels cuando está colapsado; mostrarlos al expandir */
+.sidebar-collapsed .sidebar-label{ display:none; }
+.sidebar-collapsed .app-sidebar:hover .sidebar-label{ display:inline; }
+
+/* mobile: sidebar oculto tras topbar; aparece al hover del borde */
+@media (max-width: 991.98px){
+  .app-sidebar{
+    position:fixed; left:0; top:var(--topbar-h);
+    height:calc(100vh - var(--topbar-h));
+    transform: translateX(-100%);
+  }
+  .app-sidebar:hover{ transform:none; }
+}

@@ -1,0 +1,269 @@
+{
+    "navbar": {
+        "title": "Portfolio"
+    },
+    "home": {
+        "welcome": "Hi, I'm Lautaro. Welcome to my portfolio."
+    },
+    "about": {
+        "name": "Lautaro Martínez",
+        "role": "Developer",
+        "description1": "I am passionate about programming and currently seeking a new job. University Programming Technician, continuously growing and learning in the field of web development and applications.",
+        "description2": "I consider myself a responsible and organized person, eager to keep learning and growing professionally in the field of web development and applications.",
+        "locationLabel": "Location",
+        "location": "Villa Nueva, Córdoba, Argentina",
+        "photoAlt": "Profile picture of Lautaro Martínez"
+    },
+    "projects": {
+        "title": "My Projects",
+        "viewMore": "View Details",
+        "notFound": "Project Not Found",
+        "backHome": "Back to Home",
+        "back": "Back",
+        "visit": "Visit Project",
+        "comingSoon": "Coming Soon"
+    },
+    "appPrecios": {
+        "title": "Prices App",
+        "description": "A desktop application for price management, ported to web. It simulates the original Electron behavior."
+    },
+    "appLectores": {
+        "title": "Readers App",
+        "description": "Price check and product verification app. Interactive interface with scan simulation and media management."
+    },
+    "project1": {
+        "title": "Project 1",
+        "description": "This is a short description for project 1.",
+        "fullDescription": "This is a detailed description for project 1. It explains the technologies used and the challenges overcome."
+    },
+    "project2": {
+        "title": "Project 2",
+        "description": "This is a short description for project 2.",
+        "fullDescription": "This is a detailed description for project 2."
+    },
+    "project3": {
+        "title": "Project 3",
+        "description": "This is a short description for project 3.",
+        "fullDescription": "This is a detailed description for project 3."
+    },
+    "lactilogInfo": {
+        "hero": {
+            "title": "LactiLog",
+            "description": "The definitive solution for traceability in the dairy industry. From the farm to the laboratory, total control of every liter.",
+            "demo": "Demo",
+            "back": "Back"
+        },
+        "feature1": {
+            "title": "1. Panoramic Control",
+            "description": "A centralized Dashboard to see the status of all transports in real time. Visualize key metrics and anomaly alerts instantly."
+        },
+        "feature2": {
+            "title": "2. Transport Management",
+            "description": "Detailed record of trucks and drivers. Monitors temperatures, liters, and delivery times. Automatically detects if the temperature exceeds allowed limits."
+        },
+        "feature3": {
+            "title": "3. Laboratory Quality",
+            "description": "Entry and validation of sample analysis (Fat, Protein, Antibiotics). The system blocks or alerts about batches that do not meet quality standards."
+        },
+        "cta": {
+            "title": "Live the complete experience",
+            "text": "Access the demo environment and test all functionalities as if you were a real user.",
+            "button": "Demo"
+        }
+    },
+    "appPreciosInfo": {
+        "hero": {
+            "title": "Prices App",
+            "description": "Smart price and signage management for retail. Real-time synchronization between the shelf and the central system.",
+            "demo": "Demo",
+            "back": "Back"
+        },
+        "feature1": {
+            "title": "1. Instant Scanning",
+            "description": "Use the device camera or a barcode reader to identify products instantly. View updated prices, stock, and current promotions in a second."
+        },
+        "feature2": {
+            "title": "2. Automatic Signage",
+            "description": "Price change? Generate signs and labels ready to print with a single click. A4, A5 formats, and standardized shelf labels."
+        },
+        "feature3": {
+            "title": "3. Centralized Control",
+            "description": "Consult price changes related to a specific date. Generate Excel and PDF with the prices of all products that have been modified."
+        },
+        "cta": {
+            "title": "Simplify your price management",
+            "text": "Try the tool that saves hours of manual work in branches.",
+            "button": "Demo"
+        }
+    },
+    "appLectoresInfo": {
+        "hero": {
+            "title": "Readers App",
+            "description": "Smart self-service terminals. Centralized management of devices, prices, and digital advertising.",
+            "demo": "Demo",
+            "back": "Back"
+        },
+        "feature1": {
+            "title": "1. Network Monitoring",
+            "description": "Visualize the status of all terminals in real time. Quickly identify which readers are online (green) and which require attention (red)."
+        },
+        "feature2": {
+            "title": "2. Digital Signage",
+            "description": "Maximize the impact of your terminals. When not in use, they automatically turn into dynamic advertising screens. Attract customers with visual offers and promotions."
+        },
+        "feature3": {
+            "title": "3. Content Management",
+            "description": "Intuitive administrative panel to upload and schedule videos and images. Assign specific content to groups of branches or individual terminals."
+        },
+        "feature4": {
+            "title": "4. Real-time Audit",
+            "description": "See what your customers are consulting right now. A live feed of the latest barcode scans at each terminal."
+        },
+        "cta": {
+            "title": "Power up your point of sale",
+            "text": "Discover how a network of smart readers can improve your sales.",
+            "button": "Demo"
+        }
+    },
+    "nox": {
+        "title": "Nox - Integral Management System",
+        "description": "Complete management system (ERP/POS) with real-time stock control, multiple branches, and advanced reporting.",
+        "hero": {
+            "description": "Nox is the ultimate solution for business management and, to date, my best project in terms of complexity and functionality. It combines an intuitive point of sale with a powerful real-time inventory, user, and financial management system.",
+            "back": "Back to Portfolio"
+        },
+        "features": {
+            "1": {
+                "title": "Security & Roles",
+                "desc": "Robust role-based authentication, allowing custom views and permissions for each user type."
+            },
+            "2": {
+                "title": "Intuitive POS",
+                "desc": "POS designed for agility, allowing fast and frictionless sales."
+            },
+            "3": {
+                "title": "Real-time Sales & Stock",
+                "desc": "Instant stock deduction, customer selection, and multiple payment methods with ticket printing."
+            },
+            "4": {
+                "title": "Daily Dashboard",
+                "desc": "Control panel focused on day-to-day operations: income, critical stock, cash flow, and profit margins."
+            },
+            "5": {
+                "title": "Visual Product Control",
+                "desc": "Inventory management with images. Stock syncs in real-time across all connected terminals."
+            },
+            "6": {
+                "title": "Advanced Pricing Management",
+                "desc": "Automatic final price calculation based on costs and desired profit margins, with precise decimal support."
+            },
+            "7": {
+                "title": "Live Sales Viewer",
+                "desc": "Real-time monitoring of operations being performed in the business."
+            },
+            "8": {
+                "title": "Detailed History",
+                "desc": "Complete sales record with ticket reprint and audit options."
+            },
+            "9": {
+                "title": "Returns Management",
+                "desc": "Flexible returns system allowing decisions on whether goods re-enter stock (shrinkage vs errors)."
+            },
+            "10": {
+                "title": "Intelligent Reports",
+                "desc": "Exact profit analysis, high/low rotation products, and adjustable date range reports."
+            },
+            "11": {
+                "title": "Configuration & Branding",
+                "desc": "Full customization of server, printers, and company branding (logo and data)."
+            }
+        }
+    },
+    "donEmilioCVs": {
+        "title": "CVs Manager",
+        "description": "Platform for human resources and job application management. Administrative dashboard for tracking candidates and job offers."
+    },
+    "donEmilioCVsInfo": {
+        "hero": {
+            "description": "A comprehensive solution to digitize the recruitment process. From online application to final decision, centralizing all information in one place.",
+            "demo": "Demo",
+            "back": "Back"
+        },
+        "feature1": {
+            "title": "1. Candidate Portal",
+            "description": "Clear and simple interface where candidates can upload their personal data and attach their CV in PDF format. Automatic field validation and submission confirmation."
+        },
+        "feature2": {
+            "title": "2. HR Dashboard",
+            "description": "Centralized administrative view. Filter applications by position, status (pending, interview, rejected), and date. Quick profile visualization to speed up the selection process."
+        },
+        "feature3": {
+            "title": "3. Decision Management",
+            "description": "Detailed action log. Authenticated users can change the status of applications, recording who made the decision and the reasons, ensuring transparency in the process."
+        },
+        "cta": {
+            "title": "Optimize your talent selection",
+            "text": "Try the demo and see how you can simplify CV management.",
+            "button": "Demo"
+        }
+    },
+    "grupoMharnes": {
+        "title": "Grupo MHARNES",
+        "description": "Model dairy farm dedicated to dairy production under responsible practices."
+    },
+    "mharnesInfo": {
+        "hero": {
+            "title": "Grupo MHARNES",
+            "description": "A model dairy farm leading the country's most important productive engine with commitment. Dairy production under responsible practices and cutting-edge technology.",
+            "demo": "Visit Website",
+            "back": "Back"
+        },
+        "feature1": {
+            "title": "Corporate Digital Presence",
+            "description": "Development of a solid web identity that reflects Grupo MHARNES innovation and leadership in the dairy sector. A clean and professional design that effectively communicates the company's value proposition."
+        },
+        "feature2": {
+            "title": "Multi-language Technology",
+            "description": "Implementation of i18next for instant and seamless translation. Allows international visitors to access information in their native language without page reloads, expanding the company's global reach."
+        },
+        "feature3": {
+            "title": "Educational Guided Tours",
+            "description": "Comprehensive management of institutional visits for schools, universities, and companies. The site facilitates the dissemination of these immersive experiences where the operation of a model dairy farm is made known."
+        },
+        "feature4": {
+            "title": "Testimonials and Community",
+            "description": "Section dedicated to visitor comments and experiences. A space to share the positive impact of visits and strengthen the connection with the educational and business community."
+        },
+        "feature5": {
+            "title": "Contact Management",
+            "description": "Optimized form for coordinating guided tours and general inquiries. Simplifies the communication process between interested institutions and the public relations team. It also includes a 'How to get there' button from Google Maps to make it easier for visitors to reach the dairy farm."
+        },
+        "cta": {
+            "title": "Visit the website",
+            "text": "Learn more about Grupo MHARNES and its responsible practices.",
+            "button": "Visit website"
+        }
+    },
+    "trustedCompanies": {
+        "title": "Companies that trust me"
+    },
+    "companyDetail": {
+        "relatedProjects": "Related Projects",
+        "noProjects": "No projects listed for this company.",
+        "back": "Back to Home",
+        "notFound": "Company not found",
+        "donemilio": {
+            "description": "Leading wholesale supermarket relying on our solutions for price management and customer experience."
+        },
+        "mharnes": {
+            "description": "Model dairy farm committed to innovation and responsible production practices."
+        },
+        "duyamis": {
+            "description": "Strategic partner in logistics and quality analysis for the dairy industry."
+        }
+    },
+    "footer": {
+        "contactMe": "Contact Me",
+        "rights": "All rights reserved"
+    }
+}

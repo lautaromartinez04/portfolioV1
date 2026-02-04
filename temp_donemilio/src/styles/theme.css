@@ -1,0 +1,20 @@
+@import url('https://fonts.googleapis.com/css2?family=Lexend:wght@100..900&display=swap');
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Lexend', sans-serif;
+}
+
+.card{
+  border-radius: var(--radius);
+  border:1px solid var(--nox-border);
+  box-shadow: var(--shadow);
+}
+
+.btn-primary{
+  background:var(--nox-primary);
+  border-color:var(--nox-primary);
+  font-weight:600;
+}
+.btn-primary:hover{ filter: brightness(.95); }

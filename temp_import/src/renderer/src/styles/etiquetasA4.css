@@ -1,0 +1,148 @@
+@font-face {
+    font-family: "barcode39";
+    src: url("../media/LibreBarcode39Text-Regular.ttf") format("truetype");
+}
+
+body {
+    margin: 0;
+    padding: 0;
+}
+
+/* Oculta controles en impresión */
+@media print {
+    .no-print {
+        display: none !important;
+    }
+}
+
+/* Grilla realista: 6x4cm etiquetas, 3 col x 7 filas */
+.pagina {
+    display: grid;
+    grid-template-columns: repeat(3, 8cm);
+    grid-template-rows: repeat(6, 8cm);
+    gap: 0;
+    justify-content: center;
+    padding: 2cm 0;
+    /* Márgenes superiores e inferiores seguros */
+    box-sizing: border-box;
+    page-break-inside: avoid;
+}
+
+/* Cada etiqueta: 6x4cm reales */
+.etiqueta {
+  aspect-ratio: 1/1; /* Mantiene proporción 6x4 */
+  border: 1px solid black;
+  box-sizing: border-box;
+  padding: 4px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  font-family: 'Courier New', Courier, monospace;
+  font-size: 9pt;
+  overflow: hidden;
+}
+/* Márgenes por hoja */
+@media print {
+    .etiqueta:nth-child(32n) {
+        page-break-after: always;
+    }
+}
+
+.EtiquetasTitulo {
+    font-size: 5vh;
+    text-align: center;
+    color: #e42413;
+    font-weight: bold;
+    font-family: "Lexend";
+}
+
+.EtiquetasSubtitulo {
+    font-size: 2vh;
+    text-align: center;
+    color: #e42413;
+    font-weight: bold;
+    font-family: "Lexend";
+}
+
+.EtiquetasPrint-Btn {
+    background-color: #e42413;
+    color: #fff;
+    border: 2px solid #e42413;
+    margin: 1vh;
+    padding: 10px 20px;
+    cursor: pointer;
+    border-radius: 5px;
+    font-family: "lexend" !important;
+    font-weight: bolder;
+    transition: all 0.2s ease-in-out;
+}
+
+.EtiquetasPrint-Btn:hover {
+    background-color: #fff;
+    color: #e42413;
+    border: #e42413 2px solid;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: all 0.2s ease-in-out;
+}
+
+
+/* Estilos de líneas */
+.linea {
+    line-height: 1.05;
+    text-align: center;
+}
+
+.marca {
+    font-weight: bold;
+    font-size: 13pt;
+    text-transform: uppercase;
+}
+
+.descripcion {
+    font-size: 11pt;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.cbarra {
+    text-align: center;
+    font-family: "barcode39";
+    font-size: 22pt;
+    line-height: 1;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.cbarra-num {
+    font-size: 8pt;
+    margin-top: -6px;
+}
+
+.precio-sin-imp {
+    font-size: 8 pt;
+}
+
+.precio-final {
+    font-size: 20pt;
+    font-weight: bold;
+    font-family: "Protest Riot";
+}
+
+.EtiquetasBtn {
+    border: #e42413 2px solid;
+    border-radius: 10px;
+    padding: 0.45rem;
+    font-family: "lexend";
+    font-weight: bolder;
+    color: #e42413;
+}
+
+.EtiquetasBtn:hover {
+    background-color: #e42413;
+    color: #fff;
+    border: #e42413 2px solid;
+    cursor: pointer;
+    transition: all 0.2s ease-in-out;
+}

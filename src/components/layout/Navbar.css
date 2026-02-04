@@ -1,0 +1,23 @@
+.navbar {
+    background: linear-gradient(90deg, rgba(15, 23, 42, 0.9) 0%, rgba(37, 99, 235, 0.8) 100%);
+    /* Blue gradient like user likes, but transparent */
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    position: relative;
+    /* Removed sticky */
+    z-index: 1000;
+    height: 10vh;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+}
+
+.NV-btn {
+    color: #fff;
+    border: #FFF 1px solid;
+}
+
+.NV-btn:hover {
+    background-color: #0099ff00;
+    color: #ffffff;
+    border: #ffffff 1px solid;
+}

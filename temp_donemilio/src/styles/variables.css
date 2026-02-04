@@ -1,0 +1,15 @@
+:root{
+  --nox-primary:#5170ff;
+  --nox-bg:#f6f7fb;
+  --nox-card:#ffffff;
+  --nox-border:#e9ecf2;
+  --nox-text:#1f2430;
+  --nox-muted:#6b7280;
+  --sidebar-w:240px;
+  --sidebar-w-collapsed:76px;
+  --topbar-h:64px;
+  --radius:14px;
+  --shadow:0 8px 24px rgba(16,24,40,.06);
+}
+
+body{ background-color: var(--nox-bg); color: var(--nox-text); }

@@ -1,0 +1,38 @@
+@import url('https://fonts.googleapis.com/css2?family=Hedvig+Letters+Serif:opsz@12..24&family=Lexend:wght@100..900&family=Permanent+Marker&family=Racing+Sans+One&family=Special+Elite&display=swap');
+
+@font-face {
+    font-family: "protest riot";
+    src: url("../src/media/ProtestRiot-Regular.ttf") format("opentype");
+}
+
+@font-face {
+    font-family: "Aptos black";
+    src: url("../src/media/aptos-balck.ttf") format("opentype");
+}
+
+@font-face {
+    font-family: "Made Tommy";
+    src: url("../src/media/MADE_TOMMY_Regular_PERSONAL_USE.otf") format("opentype");
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.Colore42313 {
+    background-color: #C62828;
+}
+
+.Colorffee00 {
+    background-color: #ffee00;
+}
+
+.Color0033a1 {
+    background-color: #0033a1;
+}
+
+.Colorb8d9ab {
+    background-color: #b8d9ab;
+}

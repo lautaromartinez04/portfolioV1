@@ -1,0 +1,58 @@
+.post-card{
+  background:#fff;
+  border:1px solid var(--nox-border);
+  border-radius:14px;
+  box-shadow:var(--shadow);
+  padding:12px;
+  display:flex;
+  flex-direction:column;
+
+  width:100%;
+  height:100%;
+}
+
+.post-card--wide{ width:100%; }
+
+.post-card__head{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+
+.post-card__title{ display:flex; align-items:center; gap:.25rem; }
+
+.post-card__meta{
+  display:grid;
+  grid-template-columns: 1fr;              /* 📱 mobile: 1 col */
+  gap:.5rem 1rem;
+  margin-top:.25rem;
+}
+
+.meta-item{ color:#334155; font-size:.95rem; display:flex; align-items:center; gap:.5rem; }
+
+.post-card__desc{
+  white-space:pre-wrap;
+  color:#555;
+}
+
+.post-card__foot{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  margin-top:auto;
+  gap:.5rem;
+}
+
+/* 🧱 breakpoints: tablet => 2 cols */
+@media (min-width: 768px){
+  .post-card__meta{ grid-template-columns: 1fr 1fr; }
+}
+
+/* 🖥️ desktop grande => 4 cols */
+@media (min-width: 1200px){
+  .post-card__meta{ grid-template-columns: repeat(4, 1fr); }
+}
+
+/* Pequeños detalles visuales opcionales */
+.post-card .badge{ font-weight:600; }
+.post-card .btn.btn-sm{ padding:.25rem .5rem; }

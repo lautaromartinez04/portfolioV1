@@ -1,0 +1,136 @@
+@import url('https://fonts.googleapis.com/css2?family=Hedvig+Letters+Serif:opsz@12..24&family=Lexend:wght@100..900&family=Permanent+Marker&family=Racing+Sans+One&family=Special+Elite&display=swap');
+
+@font-face {
+  font-family: "Made Tommy";
+  src: url("../media/MADE_TOMMY_Regular_PERSONAL_USE.otf") format("opentype");
+}
+
+@font-face {
+  font-family: "protest riot";
+  src: url("../media/ProtestRiot-Regular.ttf") format("opentype");
+}
+
+@font-face {
+  font-family: "Aptos black";
+  src: url("../media/aptos-balck.ttf") format("opentype");
+}
+
+.preview-wrapper {
+  flex: 1 !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  overflow: hidden !important;
+}
+
+/* Ajusta las dimensiones al tamaño real de tu diseño */
+.destacado-offer-page {
+  position: relative;
+  width: 209mm;
+  height: 153mm;
+  border: 1px solid #ccc;
+  box-sizing: border-box;
+}
+
+/* Imagen de fondo */
+.destacado-offer-bg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 209mm;
+  /* Mismo ancho que el contenedor */
+  height: 153mm;
+  /* Mismo alto que el contenedor */
+  object-fit: cover;
+  z-index: 0;
+}
+
+/* Ajustes para textos */
+.destacado-text-brand,
+.destacado-text-description,
+.destacado-text-price {
+  z-index: 1;
+}
+
+/* Cambia la tipografía de marca y descripción */
+.destacado-text-brand {
+  font-family: "Made Tommy" !important;
+  color: #000000 !important;
+}
+
+.destacado-text-description {
+  font-family: "lexend" !important;
+  color: #000000 !important;
+}
+
+/* Cambia la tipografía del precio */
+.destacado-text-price {
+  font-family: "protest riot" !important;
+  color: #000000 !important;
+}
+
+.destacado-text-price-legend {
+  font-family: "lexend" !important;
+  color: #000000 !important;
+}
+
+.Destacado-Edit-Box {
+  border: #e42413 2px solid;
+  margin: 1vh;
+  padding: 1vh;
+  border-radius: 5px;
+  font-family: "lexend" !important;
+}
+
+.Destacado-Controls {
+  font-family: "lexend" !important;
+}
+
+.Destacado-Print-Btn {
+  background-color: #e42413;
+  color: #fff;
+  border: 2px solid #e42413;
+  margin: 1vh;
+  padding: 10px 20px;
+  cursor: pointer;
+  border-radius: 5px;
+  font-family: "lexend" !important;
+  font-weight: bolder;
+  transition: all 0.2s ease-in-out;
+}
+
+.Destacado-Print-Btn:hover {
+  background-color: #ffffff;
+  color: #e42413;
+  border: #e42413 2px solid;
+  padding: 10px 20px;
+  cursor: pointer;
+  border-radius: 5px;
+  transition: all 0.2s ease-in-out;
+}
+
+/* Ocultar elementos que no se deben imprimir */
+@media print {
+  .OfertaA4-backButton {
+    display: none !important;
+  }
+
+  .preview-wrapper {
+    align-items: start !important;
+  }
+
+  .destacado-no-print {
+    display: none !important;
+  }
+
+  .destacado-offer-page {
+    border: none;
+    /* Ajuste de escala opcional */
+    transform: scale(1.16);
+    transform-origin: top center;
+  }
+
+  .destacado-offer-bg {
+    display: none !important;
+  }
+}
